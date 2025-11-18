@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: tramites-backend
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: USER_DB
+        sync: false
+        value: <to set in Render>
+      - key: PASSWORD_DB
+        sync: false
+        value: <to set in Render>
+      - key: HOST
+        sync: false
+        value: <to set in Render>
+      - key: DBNAME
+        sync: false
+        value: <to set in Render>
+      - key: PORT_DB
+        sync: false
+        value: <to set in Render>
